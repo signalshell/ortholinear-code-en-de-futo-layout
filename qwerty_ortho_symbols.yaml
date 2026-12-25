@@ -1,0 +1,50 @@
+name: QWERTY Ortho Symbols
+description: Straight 10-column grid, programming symbols and German letters on long-press
+numberRowMode: AlwaysEnabled
+attributes:
+  moreKeyMode: OnlyExplicit
+rows:
+  - numbers: "1 2 3 4 5 6 7 8 9 0"
+  - letters:
+      - [q, "?"]
+      - [w, "="]
+      - [e, "{", "€"]
+      - [r, "}"]
+      - [t, "'"]
+      - [y, "#"]
+      - [u, "&", "ü"]
+      - [i, "!"]
+      - [o, "%|%", "ö", "ø"]
+      - [p, "+", "§"]
+  - letters:
+      - [a, "@", "ä"]
+      - [s, "*", "ß"]
+      - [d, "("]
+      - [f, "\""]
+      - [g, ")"]
+      - [h, "<"]
+      - [j, "$"]
+      - [k, "|"]
+      - [l, ">"]
+      - {type: case, normal: "-", shiftedManually: "_", shiftLocked: "-"}
+  - letters:
+      - [z, "\\"]
+      - [x, "^"]
+      - [c, "["]
+      - [v, "]"]
+      - [b, "`"]
+      - [n, "~"]
+      - [m, "_", "µ"]
+      - {type: case, normal: [",", ";"], shiftedManually: "<", shiftLocked: ","}
+      - {type: case, normal: [".", ":"], shiftedManually: ">", shiftLocked: "."}
+      - {type: case, normal: "/", shiftedManually: "?", shiftLocked: "/"}
+  - bottom:
+      # Sends the Esc character as text: for terminals
+      - type: base
+        spec: "Esc|\u001b"
+        attributes: {width: Regular, style: Functional, showPopup: false, shiftable: false}
+      - $shift
+      - $action
+      - $space
+      - $delete
+      - $enter
