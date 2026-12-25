@@ -43,8 +43,8 @@ rows:
       - type: base
         spec: "Esc|\u001b"
         attributes: {width: Regular, style: Functional, showPopup: false, shiftable: false}
-      - $shift
       - $action
+      - $shift
       - $space
       - $delete
       - $enter

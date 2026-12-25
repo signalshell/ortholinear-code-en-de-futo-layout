@@ -4,12 +4,14 @@ A custom QWERTY layout for [FUTO Keyboard](https://keyboard.futo.tech/) on Andro
 The keys sit in a straight 10-column grid, like on an ortholinear or column-staggered keyboard.
 Programming symbols are on long-press under the letters, and so are the German letters.
 
+<img src="keyboard.png" alt="The layout on a phone: number row, three straight letter rows with a symbol in the corner of each key, and a bottom row with Esc, emoji, shift, space, backspace and enter" width="400">
+
 ```
  1     2     3     4     5     6     7     8     9     0
  q ?   w =   e {   r }   t '   y #   u &   i !   o %   p +
  a @   s *   d (   f "   g )   h <   j $   k |   l >   -
  z \   x ^   c [   v ]   b `   n ~   m _   , ;   . :   /
- Esc   Shift   Emoji   Space   Backspace   Enter
+ Esc   Emoji   Shift   Space   Backspace   Enter
 ```
 
 The second character on each key is what you get when you hold it.
