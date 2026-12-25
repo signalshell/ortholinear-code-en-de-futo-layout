@@ -1,6 +1,6 @@
-# QWERTY Ortho Symbols for FUTO Keyboard
+# Ortholinear Code EN/DE for FUTO Keyboard
 
-A custom layout for [FUTO Keyboard](https://keyboard.futo.tech/) on Android.
+A custom QWERTY layout for [FUTO Keyboard](https://keyboard.futo.tech/) on Android.
 The keys sit in a straight 10-column grid, like on an ortholinear or column-staggered keyboard.
 Programming symbols are on long-press under the letters, and so are the German letters.
 
@@ -33,7 +33,7 @@ Shift does nothing on the number row.
    **Developer Settings** appears in the settings menu.
 2. Open **Developer Settings > Custom layouts > Create new layout**.
 3. Set the language, for example `en_US` or `de`.
-4. Replace the example under **Layout YAML** with the contents of [`qwerty_ortho_symbols.yaml`](qwerty_ortho_symbols.yaml).
+4. Replace the example under **Layout YAML** with the contents of [`ortholinear_code_en_de.yaml`](ortholinear_code_en_de.yaml).
 5. Try it in **Test the layout**, then tap **Save**.
 6. Long-press the space bar in any text field and pick the layout.
 
